@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//HELLO CT MTUCI//Applicant Calendar//RU
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:dod-20270207@hello-miniapp.overm1nor.github.io
+DTSTAMP:20261230T112545Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:День открытых дверей КТ МТУСИ
+DESCRIPTION:Объявлена дата 7 февраля 2027. Время 
+ и адрес уточняются. Регистрация пока не 
+ подтверждена. Запись без указания часов 
+ не означает\, что встреча длится весь ден
+ ь. Перед поездкой сверить официальный са
+ йт: https://ct.mtuci.ru/.
+URL:https://ct.mtuci.ru/
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR
