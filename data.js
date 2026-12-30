@@ -193,14 +193,9 @@ window.HELLO_DATA = {
       "url": "https://ct.mtuci.ru/abitur/inform-for-abitur/"
     },
     {
-      "q": "Как проверить, что я в конкурсном списке?",
-      "a": "Открой списки поступающих, выбери программу и форму обучения. Место в списке ещё не означает зачисление.",
-      "url": "https://abitur.mtuci.ru/ranked_lists/spisok.php?levelTarget=spo_main&originalView=all"
-    },
-    {
-      "q": "Как понять, что меня уже зачислили?",
-      "a": "Открой приказ о зачислении за свой год и по своей специальности. Это не то же самое, что конкурсный список.",
-      "url": "https://ct.mtuci.ru/abitur/prikazy-o-zachislenii/"
+      "q": "Как узнать статус своего заявления?",
+      "a": "Уточни статус и дальнейшие действия у приёмной комиссии. Учитывай год набора, форму и специальность.",
+      "url": "https://ct.mtuci.ru/abitur/contacts/"
     },
     {
       "q": "Где уточнить вступительные испытания?",
@@ -246,9 +241,7 @@ window.HELLO_DATA = {
     "rules": "https://ct.mtuci.ru/abitur/pravila-priema/",
     "places": "https://ct.mtuci.ru/abitur/inform-for-abitur/",
     "bot": "https://t.me/helloctmtuci_bot",
-    "catalog": "https://ct.mtuci.ru/abitur/specialties/",
-    "ranking": "https://abitur.mtuci.ru/ranked_lists/spisok.php?levelTarget=spo_main&originalView=all",
-    "orders": "https://ct.mtuci.ru/abitur/prikazy-o-zachislenii/"
+    "catalog": "https://ct.mtuci.ru/abitur/specialties/"
   },
   "quiz": [
     {
