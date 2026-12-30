@@ -4,17 +4,16 @@ PRODID:-//HELLO CT MTUCI//Applicant Calendar//RU
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:dod-20270207@hello-miniapp.overm1nor.github.io
-DTSTAMP:20261230T112545Z
-DTSTART;VALUE=DATE:20270207
-DTEND;VALUE=DATE:20270208
-SUMMARY:День открытых дверей КТ МТУСИ
-DESCRIPTION:Объявлена дата 7 февраля 2027. Время 
- и адрес уточняются. Регистрация пока не 
- подтверждена. Запись без указания часов 
- не означает\, что встреча длится весь ден
- ь. Перед поездкой сверить официальный са
- йт: https://ct.mtuci.ru/.
-URL:https://ct.mtuci.ru/
+SEQUENCE:1
+DTSTAMP:20261230T154000Z
+DTSTART:20270207T080000Z
+SUMMARY:День открытых дверей КТ МТУСИ «Перед
+ овые технологии»
+LOCATION:Москва\, ул. Авангардная\, д. 5\, корп. 1
+DESCRIPTION:Начало деловой программы в 11:00 по М
+ оскве. Подробности участия — в анонсе ко
+ лледжа.
+URL:https://ct.mtuci.ru/dod/peredovie_tehnology/
 STATUS:CONFIRMED
 END:VEVENT
 END:VCALENDAR
